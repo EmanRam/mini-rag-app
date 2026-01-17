@@ -4,4 +4,15 @@ A lightweight Retrieval-Augmented Generation (RAG) application that retrieves re
 
 ## Requirements
 
+### Install the required packages
+
+```bash
+$ pip install -r requirements.txt
+```
+
+### Setup the environment variables
+
+```bash
+$ cp .env.example .env
+```
 
