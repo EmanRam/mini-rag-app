@@ -16,6 +16,14 @@ $ pip install -r requirements.txt
 $ cp .env.example .env
 ```
 
+## Run Docker Compose Services
+```bash
+$ cd docker
+$ cp .env.example .env
+```
+
+- update `.env` with your credentials
+
 ## Run the FastAPI server
 
 ```bash

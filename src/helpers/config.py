@@ -10,6 +10,9 @@ class Settings(BaseSettings):
 
     FILE_DEFAULT_CHUNK_SIZE: int
 
+    MONGO_URL: str
+    MONGO_DATABASE: str
+
     class Config:
         env_file = ".env"
 
